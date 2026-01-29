@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+crewai
+litellm
+pydantic
+pydantic-settings
+python-dotenv
+asyncio
+pathlib
+typing-extensions
