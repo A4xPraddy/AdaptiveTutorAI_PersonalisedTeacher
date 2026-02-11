@@ -11,7 +11,7 @@
 
 ---
 
-## 🧠 System Architecture & Workflow
+##  System Architecture & Workflow
 
 The platform operates on a **Sequential Agentic Workflow**, ensuring that every lesson and quiz is contextually aware of the student's specific learning path.
 
@@ -30,7 +30,7 @@ The system dynamically generates **Mermaid.js syntax** within lesson briefs. The
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
 *   **Mission Control Dashboard:** A futuristic, dark-mode UI with high-animation transitions powered by Framer Motion.
 *   **Daily Phase Timeline:** Breaks down complex subjects into "Daily Phases" rather than vague weeks.
@@ -42,7 +42,7 @@ The system dynamically generates **Mermaid.js syntax** within lesson briefs. The
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 | Layer | Technology |
 | :--- | :--- |
@@ -55,7 +55,7 @@ The system dynamically generates **Mermaid.js syntax** within lesson briefs. The
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 * Python 3.10 or 3.11
@@ -90,7 +90,7 @@ npm install
 npm run dev
 ```
 
-## 🏗️ Project Structure
+## Project Structure
 ```bash
 ADAPTIVE-TUTOR-AI/
 ├── agents/                  # AI ORCHESTRATION LAYER (CrewAI)
@@ -121,7 +121,7 @@ ADAPTIVE-TUTOR-AI/
 └── README.md                # Technical documentation
 ```
 
-## 📈 Engineering Challenges Solved
+## Engineering Challenges Solved
 * Latency Optimization: Successfully migrated the backend from Gemini (high latency/low rate limits) to Groq LPUs, achieving a 10x speed increase for agentic chains.
 * Agentic Constraints: Implemented strict prompt engineering to eliminate "Hashtag" formatting clutter (#) in favor of professional bold-header Markdown styles.
 * Data Serialization: Resolved Pydantic validation errors by engineering custom string-forcing logic for AI-generated metadata.
@@ -129,7 +129,7 @@ ADAPTIVE-TUTOR-AI/
 
 ---
 
-## 🔮 Future Roadmap
+## Future Roadmap
 
 - [ ] **Multi-Modal Support:** Integration of Whisper AI for voice-to-lesson interaction.
 - [ ] **Vector Memory (RAG):** Adding ChromaDB support to allow students to upload their own textbooks as context.
